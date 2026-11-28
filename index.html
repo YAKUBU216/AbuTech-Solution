@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AbuTech Solutions | IT Services</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+
+        /* =========================
+           GENERAL STYLES
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #1E293B;
+            background-color: #F8FAFC;
+            line-height: 1.6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background-color: #FFFFFF;
+        }
+
+        .head {
+            display: flex;
+            align-items: center;
+        }
+
+        .head i {
+            font-size: 30px;
+            color: #4A4AD7;
+            margin-right: 10px;
+        }
+
+        .abutech h4 {
+            font-size: 18px;
+            line-height: 1.2;
+        }
+
+        .abutech .solutions {
+            color: #4A4AD7;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: #1E293B;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #4A4AD7;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 22px;
+            background-color: #4A4AD7;
+            color: #FFFFFF;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0F172A;
+        }
+
+        /* =========================
+           HERO SECTION
+        ========================= */
+
+        .hero {
+            min-height: 350px;
+            padding: 60px 5%;
+
+            background-image:
+                linear-gradient(
+                    rgba(15, 23, 42, 0.55),
+                    rgba(15, 23, 42, 0.55)
+                ),
+                url("img/laptop-table-with-opened-code-editor-programming-style-technology-background_946657-18862.avif");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            color: #FFFFFF;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #FFFFFF;
+            font-size: 17px;
+            margin-bottom: 12px;
+            max-width: 600px;
+        }
+
+        .hero-buttons {
+            margin-top: 15px;
+        }
+
+        .hero-buttons .btn {
+            margin-right: 10px;
+        }
+
+        /* =========================
+           ABOUT SECTION
+        ========================= */
+
+        .about {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 40px;
+
+            padding: 50px 5%;
+            background-color: #FFFFFF;
+        }
+
+        .about-image img {
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .about-content {
+            max-width: 600px;
+        }
+
+        .about-content h2 {
+            color: #4A4AD7;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .about-content p {
+            margin-bottom: 12px;
+        }
+
+        /* =========================
+           SERVICES SECTION
+        ========================= */
+
+        .services-section {
+            padding: 50px 5%;
+            background-color: #F8FAFC;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #4A4AD7;
+            font-size: 28px;
+            margin-bottom: 35px;
+        }
+
+        .our-services {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .our-service {
+            background-color: #FFFFFF;
+            width: 250px;
+            padding: 30px 20px;
+
+            text-align: center;
+
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .our-service:hover {
+            transform: translateY(-5px);
+        }
+
+        .our-service i {
+            font-size: 30px;
+            color: #4A4AD7;
+            margin-bottom: 15px;
+        }
+
+        .our-service h3 {
+            margin-bottom: 10px;
+            color: #1E293B;
+        }
+
+        .our-service p {
+            color: #64748B;
+        }
+
+        /* =========================
+           WHY CHOOSE US
+        ========================= */
+
+        .why-section {
+            padding: 40px 5%;
+            background-color: #FFFFFF;
+        }
+
+        .why-section .section-title {
+            margin-bottom: 25px;
+        }
+
+        .whychoose {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+
+            background-color: #0F172A;
+            color: #FFFFFF;
+
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .reason {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex: 1;
+        }
+
+        .reason svg {
+            width: 35px;
+            height: 35px;
+            flex-shrink: 0;
+        }
+
+        .reason-text h3 {
+            margin-bottom: 5px;
+        }
+
+        .reason-text p {
+            color: #CBD5E1;
+        }
+
+        /* =========================
+           CONTACT SECTION
+        ========================= */
+
+        .contact-section {
+            padding: 50px 5%;
+            background-color: #F8FAFC;
+        }
+
+        .contact-section h2 {
+            color: #4A4AD7;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .contact-section > p {
+            margin-bottom: 30px;
+        }
+
+        .contact-us {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .contact-form {
+            flex: 1;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #CBD5E1;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .contact-form textarea {
+            min-height: 120px;
+            resize: vertical;
+            margin-bottom: 15px;
+        }
+
+        .contact-form button {
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .contact-information {
+            flex: 1;
+        }
+
+        .contact-information h3 {
+            margin-bottom: 20px;
+        }
+
+        .contact-loc {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .contact-loc i {
+            color: #4A4AD7;
+            font-size: 20px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background-color: #0F172A;
+            color: #FFFFFF;
+        }
+
+        .footer-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 5%;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-logo i {
+            font-size: 30px;
+            color: #4A4AD7;
+        }
+
+        .footer-logo h4 {
+            line-height: 1.2;
+        }
+
+        .footer-logo span {
+            color: #4A4AD7;
+        }
+
+        .footer-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-nav a {
+            color: #FFFFFF;
+        }
+
+        .footer-nav a:hover {
+            color: #4A4AD7;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons a {
+            color: #FFFFFF;
+            font-size: 18px;
+        }
+
+        .social-icons a:hover {
+            color: #4A4AD7;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding: 12px;
+            background-color: #E5ECED;
+            color: #1E293B;
+        }
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                padding: 40px 5%;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .hero p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-image img {
+                max-width: 300px;
+            }
+
+            .our-services {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .our-service {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            .whychoose {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .reason {
+                width: 100%;
+            }
+
+            .contact-us {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .form-row {
+                flex-direction: column;
+            }
+
+            .footer-main {
+                flex-direction: column;
+                gap: 25px;
+                text-align: center;
+            }
+
+            .footer-nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header>
+
+        <div class="head">
+
+            <i class="fa-solid fa-code"></i>
+
+            <div class="abutech">
+                <h4>AbuTech</h4>
+                <h4 class="solutions">Solutions</h4>
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="get-started">
+            <a href="#contact" class="btn">Get Started</a>
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================= -->
+
+    <section class="hero" id="home">
+
+        <h1>Reliable IT Solutions for<br>Your Business</h1>
+
+        <p>
+            We build websites, develop software, provide IT support
+            and networking solutions for individuals and businesses.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#services" class="btn">Our Services</a>
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT SECTION
+    ========================= -->
+
+    <section class="about" id="about">
+
+        <div class="about-image">
+
+            <img src="img/pensive-programmer-working-on-desktop-260nw-1155836068.webp"
+                alt="Developer working on a computer">
+
+        </div>
+
+        <div class="about-content">
+
+            <h2>About Us</h2>
+
+            <p>
+                AbuTech Solutions is a professional IT company that delivers
+                high-quality IT services to its clients.
+            </p>
+
+            <p>
+                We provide innovative and reliable technology services
+                to help businesses grow and operate efficiently.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVICES SECTION
+    ========================= -->
+
+    <section class="services-section" id="services">
+
+        <h2 class="section-title">Our Services</h2>
+
+        <div class="our-services">
+
+            <div class="our-service">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Website Development</h3>
+
+                <p>
+                    Modern, responsive and user-friendly websites
+                    for businesses and individuals.
+                </p>
+
+            </div>
+
+
+            <div class="our-service">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Software Development</h3>
+
+                <p>
+                    Custom software solutions designed to meet
+                    business requirements.
+                </p>
+
+            </div>
+
+
+            <div class="our-service">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>IT Support</h3>
+
+                <p>
+                    Reliable technical support and troubleshooting
+                    for computer systems.
+                </p>
+
+            </div>
+
+
+            <div class="our-service">
+
+                <i class="fa-solid fa-network-wired"></i>
+
+                <h3>Networking Solutions</h3>
+
+                <p>
+                    Network installation, configuration and
+                    troubleshooting services.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WHY CHOOSE US
+    ========================= -->
+
+    <section class="why-section">
+
+        <h2 class="section-title">Why Choose Us?</h2>
+
+        <div class="whychoose">
+
+            <div class="reason">
+
+                <i class="fa-solid fa-square-check"></i>
+
+                <div class="reason-text">
+
+                    <h3>Reliable Service</h3>
+
+                    <p>
+                        We deliver on time and ensure quality.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="reason">
+
+                <i class="fa-solid fa-square-check"></i>
+
+                <div class="reason-text">
+
+                    <h3>Experienced Team</h3>
+
+                    <p>
+                        Our team provides professional IT solutions.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="reason">
+
+                <i class="fa-solid fa-square-check"></i>
+
+                <div class="reason-text">
+
+                    <h3>Customer Satisfaction</h3>
+
+                    <p>
+                        We prioritize our clients and their needs.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT SECTION
+    ========================= -->
+
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Have a project inquiry? Send us a message.
+        </p>
+
+        <div class="contact-us">
+
+            <!-- Contact Form -->
+
+            <form class="contact-form">
+
+                <div class="form-row">
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Enter your name"
+                        required>
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+                <textarea
+                    name="message"
+                    placeholder="Enter your message"
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+
+            <!-- Contact Information -->
+
+            <div class="contact-information">
+
+                <h3>Contact Information</h3>
+
+                <div class="contact-loc">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <p>Accra, Ghana</p>
+
+                </div>
+
+                <div class="contact-loc">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <p>0597351260</p>
+
+                </div>
+
+                <div class="contact-loc">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <p>info@abutech.com</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <div class="footer-main">
+
+            <!-- Logo -->
+
+            <div class="footer-logo">
+
+                <i class="fa-solid fa-code"></i>
+
+                <div>
+                    <h4>AbuTech</h4>
+                    <span>Solutions</span>
+                </div>
+
+            </div>
+
+
+            <!-- Footer Navigation -->
+
+            <div class="footer-nav">
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+        
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="#" >
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+    
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 AbuTech Solutions.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
